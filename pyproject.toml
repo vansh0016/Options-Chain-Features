@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "options-chain-features"
+version = "1.0.0"
+description = "Deterministic feature engineering for options chain data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+authors = [
+  { name = "Vansh Ashok Setpal" }
+]
+
+keywords = [
+  "options",
+  "derivatives",
+  "feature-engineering",
+  "quantitative-finance",
+  "volatility",
+  "greeks",
+  "options-chain",
+  "machine-learning"
+]
+
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Office/Business :: Financial :: Investment"
+]
+
+dependencies = [
+  "polars>=1.30",
+  "numpy>=1.24",
+  "duckdb>=0.9",
+  "pyarrow>=10.0",
+  "python-dateutil>=2.8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "mkdocs>=1.5",
+  "mkdocs-material>=9.5",
+]
+
+[project.urls]
+Homepage = "https://vansh0016.github.io/options-chain-features/"
+Documentation = "https://vansh0016.github.io/options-chain-features/"
+Repository = "https://github.com/vansh0016/options-chain-features"
+Issues = "https://github.com/vansh0016/options-chain-features/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["tests*", "notebooks*", "data*"]

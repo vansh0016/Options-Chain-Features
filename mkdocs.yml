@@ -1,0 +1,57 @@
+site_name: Options Chain Features
+site_description: Deterministic feature engineering for options chain data
+site_url: https://vansh0016.github.io/options-chain-features/
+
+repo_name: vansh0016/options-chain-features
+repo_url: https://github.com/vansh0016/options-chain-features
+edit_uri: edit/master/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - toc.integrate
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+nav:
+  - Home: index.md
+  - Getting Started: getting_started.md
+
+  - Pipelines: pipelines.md
+
+  - Features:
+      - OHLCV: features/ohlcv.md
+      - Implied Volatility: features/iv.md
+      - Skew & Smile: features/skew_smile.md
+      - Term Structure: features/term_structure.md
+      - Liquidity: features/liquidity.md
+
+  - Greeks:
+      - Overview: greeks/overview.md
+      - Per-Option Greeks: greeks/per_option.md
+      - Exposure Features: greeks/exposures.md
+
+  - API Reference: api.md
+
+  - Data & Schemas:
+      - Schemas: schemas.md
+      - IO Layer: io.md
+
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.details
